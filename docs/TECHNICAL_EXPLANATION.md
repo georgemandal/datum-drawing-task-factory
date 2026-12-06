@@ -41,9 +41,18 @@ Nothing is hard-coded: runs are seeded and repeatable, and no output is correcte
 - **Manual fixes**: none.
 
 ## 6. Model choices and findings
-Models evaluated (declared): Google Gemini - gemini-3.5-flash-lite, gemini-3.8-flash (partial, free-tier daily limit), gemini-4-hydrogen. Any other model can be tested by placing its API key in `API_KEY.txt`; xAI, OpenAI and Anthropic keys are recognised but **untested**.
+Models evaluated (declared): Google Gemini - gemini-3.5-flash-lite (all 22 tasks), gemini-4-hydrogen (19 of 22 tasks; its daily limit stopped the last 3 L4 tasks) and gemini-3.8-flash (2 of 22, excluded from comparison because its daily limit and slow replies stopped it). Any other model can be tested by placing its API key in `API_KEY.txt`; xAI, OpenAI and Anthropic keys are recognised but **untested**.
 
-First full result (44 mixed drawings, gemini-3.5-flash-lite): overall 43%; L1 83%, L2 100%, L3 36%, L4 17%. It reads and counts well but misses omissions (missing dimension found 1 of 9 times, chain errors 7 of 10), fails on every task with two or more flaws (0 of 11), raised false alarms on 2 of 4 clean parts and invented a rule name that does not exist. *(Gemini 4 results: see Findings_Report in sample_output.)*
+Result on one 22-drawing set (seed 2026, all 22 reference answers confirmed by the independent audit). On the 19 tasks both models answered:
+| Level | gemini-3.5-flash-lite | gemini-4-hydrogen |
+|---|---|---|
+| L1 Read (3) | 67% | 100% |
+| L2 Count and locate (3) | 100% | 100% |
+| L3 Dimension check (6) | 33% | 100% |
+| L4 Manufacturability (7) | 14% | 71% |
+| All 19 | 42% (8/19) | 89% (17/19) |
+
+flash-lite on all 22 tasks: 45% (10/22); it found 0 of 3 missing dimensions and solved 0 of 4 parts with several subtle flaws. hydrogen's weakest class was subtle parts with two or more flaws (2 of 4). Both models read and count well; the stronger model also handles dimension checks, and shop-rule checking with several flaws is where both fail. This is a small sample (22 tasks), so the numbers show a pattern, not a precise ranking.
 
 ## 7. Core assumptions
 - Drawings are simplified but follow standard conventions (diameter dimensions, centre lines, sections, thread representation, first-angle note).
