@@ -1,0 +1,5 @@
+API_KEY.txt
+Output/
+__pycache__/
+*.pyc
+~$*.xlsx

@@ -1,0 +1,109 @@
+{
+ "tool_version": "0.9.1",
+ "created": "2026-12-06T22:13:58",
+ "seed": 2026,
+ "counts": {
+  "1": 3,
+  "2": 3,
+  "3": 6,
+  "4": 10
+ },
+ "rules_source": "C:\\Users\\User\\Downloads\\Drawing Task Factory v0.9.1\\DrawingTaskFactory\\DFM_Rules.xlsx",
+ "rules_fingerprint": "348bd0e2",
+ "rules_all_approved": true,
+ "rules": {
+  "EDGE_WEB": 1.0,
+  "HOLE_SPACING": 1.0,
+  "DEPTH_RATIO": 6.0,
+  "MIN_HOLE_DIA": 2.0,
+  "CORNER_RADIUS": 1.5,
+  "WALL_THICKNESS": 2.0,
+  "MIN_SLOT_WIDTH": 3.0,
+  "TOLERANCE_LIMIT": 0.02,
+  "FLOOR_THICKNESS": 2.0,
+  "CHAIN_TOLERANCE": 0.05,
+  "SHAFT_SLENDER": 12.0,
+  "KEYWAY_DEPTH_RATIO": 0.15,
+  "KEYWAY_RUNOUT": 2.0,
+  "CROSS_HOLE_RATIO": 0.3,
+  "THREAD_LENGTH": 2.0,
+  "ADJACENT_STEP": 1.0
+ },
+ "tasks": 22,
+ "audit_agreed": 22,
+ "rejected_by_audit_and_regenerated": 0,
+ "crowded_layouts_redrawn": 14,
+ "variety": {
+  "by_level": {
+   "L1 Read": 3,
+   "L2 Count and locate": 3,
+   "L3 Dimension check": 6,
+   "L4 Manufacturability": 10
+  },
+  "by_question_kind": {
+   "x_distance": 1,
+   "overall_height": 1,
+   "section_length": 1,
+   "count_sections": 1,
+   "count_blind_holes": 1,
+   "closest_left": 1,
+   "dimension_check": 6,
+   "shop_check": 10
+  },
+  "by_flaw": {
+   "CHAIN_MISMATCH": 3,
+   "MISSING_DIMENSION": 3,
+   "KEYWAY_RUNOUT": 2,
+   "TOLERANCE_LIMIT": 1,
+   "MIN_HOLE_DIA": 2,
+   "CORNER_RADIUS": 1,
+   "WALL_THICKNESS": 1,
+   "EDGE_WEB": 1,
+   "THREAD_LENGTH": 1,
+   "MIN_SLOT_WIDTH": 2,
+   "KEYWAY_DEPTH_RATIO": 1,
+   "SHAFT_SLENDER": 2,
+   "FLOOR_THICKNESS": 1
+  },
+  "by_units": {
+   "mm": 15,
+   "inch": 7
+  },
+  "by_family": {
+   "plate": 11,
+   "shaft": 11
+  },
+  "by_difficulty": {
+   "standard": 12,
+   "hard": 10
+  },
+  "by_severity": {
+   "none": 9,
+   "subtle": 8,
+   "obvious": 5
+  },
+  "by_feature_count": {
+   "4": 3,
+   "6": 3,
+   "8": 3,
+   "5": 4,
+   "7": 5,
+   "9": 3,
+   "10": 1
+  },
+  "by_feature_mix": {
+   "HS": 3,
+   "HPS": 3,
+   "TX": 1,
+   "K": 1,
+   "H": 2,
+   "KT": 1,
+   "HP": 3,
+   "GK": 2,
+   "GKX": 1,
+   "GX": 2,
+   "GKTX": 2,
+   "KX": 1
+  }
+ }
+}

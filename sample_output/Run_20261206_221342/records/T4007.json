@@ -1,0 +1,283 @@
+{
+ "task_id": "T4007",
+ "units": "inch",
+ "title_block": {
+  "thickness_text": "0.750 in",
+  "units_text": "INCH"
+ },
+ "outline": {
+  "W": 120.65,
+  "H": 69.85
+ },
+ "drawn_features": [
+  {
+   "id": "H1",
+   "type": "hole",
+   "x": 14.478,
+   "y": 33.655,
+   "d": 6.35
+  },
+  {
+   "id": "H2",
+   "type": "hole",
+   "x": 47.752,
+   "y": 13.843,
+   "d": 6.35
+  },
+  {
+   "id": "H3",
+   "type": "hole",
+   "x": 75.438,
+   "y": 56.388,
+   "d": 4.7498
+  },
+  {
+   "id": "H4",
+   "type": "hole",
+   "x": 103.759,
+   "y": 23.622,
+   "d": 4.7498
+  },
+  {
+   "id": "P1",
+   "type": "pocket",
+   "x": 31.369,
+   "y": 45.085,
+   "w": 18.288,
+   "h": 21.844,
+   "r": 4.7498
+  }
+ ],
+ "overall_x_text": "4.750",
+ "overall_y_text": "2.750",
+ "chain_x": [
+  {
+   "from": "EDGE",
+   "to": "H1",
+   "text": "0.570"
+  },
+  {
+   "from": "H1",
+   "to": "P1",
+   "text": "0.665"
+  },
+  {
+   "from": "P1",
+   "to": "H2",
+   "text": "0.645"
+  },
+  {
+   "from": "H2",
+   "to": "H3",
+   "text": "1.090"
+  },
+  {
+   "from": "H3",
+   "to": "H4",
+   "text": "1.115"
+  },
+  {
+   "from": "H4",
+   "to": "EDGE",
+   "text": "0.665"
+  }
+ ],
+ "ord_y": [
+  {
+   "feature": "H1",
+   "text": "1.325"
+  },
+  {
+   "feature": "H2",
+   "text": "0.545"
+  },
+  {
+   "feature": "H3",
+   "text": "2.220"
+  },
+  {
+   "feature": "H4",
+   "text": "0.930"
+  },
+  {
+   "feature": "P1",
+   "text": "1.775"
+  }
+ ],
+ "callouts": [
+  {
+   "id": "H1",
+   "text": "\u00d80.250 THRU",
+   "printed": "\u00d80.250 THRU",
+   "anchor": [
+    83.36,
+    145.6
+   ],
+   "at": [
+    83.36,
+    133.6
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "\u00d80.250 \u00b10.002 THRU",
+   "printed": "\u00d80.250 \u00b10.002 THRU",
+   "anchor": [
+    146.24,
+    108.16
+   ],
+   "at": [
+    146.24,
+    96.16
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "\u00d80.187 \u00b10.01 THRU",
+   "printed": "\u00d80.187 \u00b10.01 THRU",
+   "anchor": [
+    198.56,
+    190.072
+   ],
+   "at": [
+    198.56,
+    176.56
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "\u00d80.187 THRU",
+   "printed": "\u00d80.187 THRU",
+   "anchor": [
+    252.07999999999998,
+    128.152
+   ],
+   "at": [
+    252.07999999999998,
+    114.63999999999999
+   ]
+  },
+  {
+   "id": "P1",
+   "text": "POCKET 0.720 x 0.860, R0.187, DEPTH 0.715",
+   "printed": "POCKET 0.720 x 0.860,\nR0.187, DEPTH 0.715",
+   "anchor": [
+    132.56,
+    163.2
+   ],
+   "at": [
+    165.28,
+    163.2
+   ]
+  }
+ ],
+ "balloons": [
+  {
+   "text": "H1",
+   "anchor": [
+    83.36,
+    157.6
+   ],
+   "at": [
+    83.36,
+    161.7
+   ],
+   "r": 2.9
+  },
+  {
+   "text": "H2",
+   "anchor": [
+    146.24,
+    120.16
+   ],
+   "at": [
+    146.24,
+    124.25999999999999
+   ],
+   "r": 2.9
+  },
+  {
+   "text": "H3",
+   "anchor": [
+    198.56,
+    199.048
+   ],
+   "at": [
+    198.56,
+    203.148
+   ],
+   "r": 2.9
+  },
+  {
+   "text": "H4",
+   "anchor": [
+    252.07999999999998,
+    137.128
+   ],
+   "at": [
+    252.07999999999998,
+    141.22799999999998
+   ],
+   "r": 2.9
+  },
+  {
+   "text": "P1",
+   "anchor": [
+    115.28,
+    193.83999999999997
+   ],
+   "at": [
+    115.28,
+    197.93999999999997
+   ],
+   "r": 2.9
+  }
+ ],
+ "sheet": {
+  "ox": 56.0,
+  "oy": 88.0,
+  "s": 1.889763779527559
+ },
+ "notes": [
+  "MATERIAL CERTIFICATE REQUIRED",
+  "ALL DIMENSIONS IN INCHES"
+ ],
+ "shop_rules": [
+  [
+   "EDGE_WEB",
+   "EDGE_WEB: Hole edge to plate edge >= 1 x hole dia"
+  ],
+  [
+   "HOLE_SPACING",
+   "HOLE_SPACING: Gap between two holes >= 1 x smaller hole dia"
+  ],
+  [
+   "DEPTH_RATIO",
+   "DEPTH_RATIO: Hole depth / hole dia <= 6  (THRU hole: depth = T)"
+  ],
+  [
+   "MIN_HOLE_DIA",
+   "MIN_HOLE_DIA: Hole dia >= 2 mm"
+  ],
+  [
+   "CORNER_RADIUS",
+   "CORNER_RADIUS: Pocket inside-corner radius >= 1.5 mm"
+  ],
+  [
+   "WALL_THICKNESS",
+   "WALL_THICKNESS: Wall from slot/pocket to any edge or feature >= 2 mm"
+  ],
+  [
+   "MIN_SLOT_WIDTH",
+   "MIN_SLOT_WIDTH: Slot width >= 3 mm"
+  ],
+  [
+   "TOLERANCE_LIMIT",
+   "TOLERANCE_LIMIT: No stated tolerance tighter than +/-0.02 mm"
+  ],
+  [
+   "FLOOR_THICKNESS",
+   "FLOOR_THICKNESS: Floor under pocket/blind hole (T - depth) >= 2 mm"
+  ]
+ ]
+}
